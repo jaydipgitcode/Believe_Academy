@@ -1,0 +1,1 @@
+drop DATABASE Academy_Data;
